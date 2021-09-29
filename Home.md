@@ -6,6 +6,7 @@
 
 The specific topic title or The keywords or search terms:
    - AI, ECG(heart rate),EEG, Biofeedback, Meditation, Philosophy of Mind, Mindfulness, Mind-body problem, Consciousness
+
 The research question/problem statement/abstract:
    - How conscious are we?
    - There might a correlation between AI and human beings in terms of being aware of certain things?
