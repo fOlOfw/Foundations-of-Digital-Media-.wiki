@@ -15,7 +15,7 @@ The research question/problem statement/abstract:
    - Mind-body problem ?
    - What could be the AI’s role in people’s (achieving their) awareness?
 	
-### Reading List
+### Reading List (APA or Chicago Style)
 
 -	Mind Design II: Philosophy, Psychology, and Artificial Intelligence book
 -	https://www.frontiersin.org/articles/10.3389/fnhum.2015.00145/full
@@ -32,16 +32,16 @@ The research question/problem statement/abstract:
 -	https://distill.pub/2017/aia/
 -	https://www.dougengelbart.org/content/view/138/
 -	https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/
--	https://onlinelibrary.wiley.com/doi/epdf/10.1093/clipsy.bpg015 !! Find the paper
+-	https://onlinelibrary.wiley.com/doi/epdf/10.1093/clipsy.bpg015  Paper not available?
 -	https://journals.sagepub.com/doi/10.1177/1073191105283504
 -	https://link.springer.com/article/10.1007%2Fs12671-012-0102-9
 -	https://www.tandfonline.com/doi/full/10.1080/10478400701598355
 -	https://journals.lww.com/psychosomaticmedicine/fulltext/2003/07000/alterations_in_brain_and_immune_function_produced.14.aspx
--	https://pubmed.ncbi.nlm.nih.gov/20141295/ - paper not available?
--	https://pubmed.ncbi.nlm.nih.gov/15295915/ - - paper not available?
+-	https://pubmed.ncbi.nlm.nih.gov/20141295/  Paper not available?
+-	https://pubmed.ncbi.nlm.nih.gov/15295915/  Paper not available?
 -	https://link.springer.com/article/10.1007%2Fs12671-012-0123-4
--	https://www.ingentaconnect.com/contentone/imp/jcs/2000/00000007/f0020011/1057?crawler=true !!! important paper – check references!
--	https://econtent.hogrefe.com/doi/full/10.1024/1421-0185/a000080 - paper not available?
+-	https://www.ingentaconnect.com/contentone/imp/jcs/2000/00000007/f0020011/1057?crawler=true  Important paper (check references)
+-	https://econtent.hogrefe.com/doi/full/10.1024/1421-0185/a000080  Paper not available?
 -	https://www.semanticscholar.org/paper/Transcendental-meditation%2C-self-actualization%2C-and-Alexander-Rainforth/ce3f992d9ea096d162d164fbfede6db63279b796
 -	https://pubmed.ncbi.nlm.nih.gov/4191449/
 
