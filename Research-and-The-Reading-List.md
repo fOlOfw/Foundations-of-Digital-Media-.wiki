@@ -23,10 +23,10 @@ The research question/problem statement/abstract:
 -	Baer, R.A. (2003), Mindfulness Training as a Clinical Intervention: A Conceptual and Empirical Review. Clinical Psychology: Science and Practice, 10: 125-143. https://doi.org/10.1093/clipsy.bpg015  Paper not available?
 -	Baer, R. A., Smith, G. T., Hopkins, J., Krietemeyer, J., & Toney, L. (2006). Using Self-Report Assessment Methods to Explore Facets of Mindfulness. Assessment, 13(1), 27–45. https://doi.org/10.1177/1073191105283504
 -	Bergomi, C., Tschacher, W. & Kupper, Z. Measuring Mindfulness: First Steps Towards the Development of a Comprehensive Mindfulness Scale. Mindfulness 4, 18–32 (2013). https://doi.org/10.1007/s12671-012-0102-9
--       Bush, V. (2008). As we may think. online (1945). URL https://www. theatlantic. com/magazine/archive/1945/07/as-we-may-think/303881.
--	Davidson, R. J., Kabat-Zinn, J., Schumacher, J., Rosenkranz, M., Muller, D., Santorelli, S. F., ... & Sheridan, J. F. (2003). Alterations in brain and immune function produced by mindfulness meditation. Psychosomatic medicine, 65(4), 564-570.
--	Deka, D., & Deka, B. (2021). Characterization of heart rate variability signal for distinction of meditative and pre-meditative states. Biomedical Signal Processing and Control, 66, 102414.
--       Haq, K. T., Howell, S. J., & Tereshchenko, L. G. (2020). Applying Artificial Intelligence to ECG Analysis: Promise of a Better Future.
+- Bush, V. (2008). As we may think. online (1945). URL https://www. theatlantic. com/magazine/archive/1945/07/as-we-may-think/303881.
+- Davidson, R. J., Kabat-Zinn, J., Schumacher, J., Rosenkranz, M., Muller, D., Santorelli, S. F., ... & Sheridan, J. F. (2003). Alterations in brain and immune function produced by mindfulness meditation. Psychosomatic medicine, 65(4), 564-570.
+- Deka, D., & Deka, B. (2021). Characterization of heart rate variability signal for distinction of meditative and pre-meditative states. Biomedical Signal Processing and Control, 66, 102414.
+- Haq, K. T., Howell, S. J., & Tereshchenko, L. G. (2020). Applying Artificial Intelligence to ECG Analysis: Promise of a Better Future.
 -	Haugeland, J. (1997). Mind Design II: Philosophy, Psychology, and Artificial Intelligence (Bradford Book).
 -	Ivanovski, B., & Malhi, G. (2007). The psychological and neurophysiological concomitants of mindfulness forms of meditation. Acta Neuropsychiatrica, 19(2), 76-91. doi:10.1111/j.1601-5215.2007.00175.x
 -	Kinkhabwala, D., & Bhavesh, A. (2020). Can Meditation Practices Be Elevated, for the Higher Level of Consciousness, Taking Help of Artificial Intelligence?. Taking Help of Artificial Intelligence.
