@@ -1,7 +1,18 @@
 # Journal
-## Week 3 - September 29th:
-Previous weeks' codes will be added to this week.
+## Week 3:
+Explorable Explanation Simulation
+
+
+
 Codepen link: https://codepen.io/folofw
+
+
+
+
+
+
+
+
 
 
 
