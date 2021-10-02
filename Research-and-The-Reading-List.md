@@ -42,3 +42,4 @@ The research question/problem statement/abstract:
 - http://www.ee.bilkent.edu.tr/~ge301/ainotes.pdf
 - https://www.dougengelbart.org/content/view/138/
 - https://www.sciencedirect.com/science/article/pii/S0005796714001132
+- https://www.frontiersin.org/articles/10.3389/fnins.2019.01321/full
