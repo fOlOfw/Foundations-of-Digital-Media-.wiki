@@ -1,4 +1,4 @@
-> > > > > > > > > > > > > > > > > > > > ## Human Topology ##
+ ### Human Topology ###
 
 This paper describes an art exploration of understanding one’s mind and body relation through meditation assisted with biofeedback data visualization in a virtual space. This piece is about creating mind-body awareness in one’s self accompanied by a machine learning model that mimics the one’s biofeedback data learned through a supervised learning model and then generates one’s form in the space. The aim is to make one aware of their physical and mental actions guided by a replica of their form. 
 The paper focuses on four main components: achieving awareness with meditation, collecting biosignals, and using supervised machine learning to understand, differentiate awareness in one’s self, and lastly, visualizing a replica form to make one self-aware of their body.
