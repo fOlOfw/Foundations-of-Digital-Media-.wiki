@@ -11,7 +11,7 @@ The research question/problem statement/abstract:
    - Mind-body problem ?
    - What could be the AI’s role in people’s (achieving their) awareness?
 	
-### Reading List (APA or Chicago Style) - (formatting errors!)
+### Reading List (APA or Chicago Style) 
 
 - Alexander, C.N., Rainforth, M., & Gelderloos, P. (1991). Transcendental meditation, self-actualization, and psychological health: A conceptual overview and statistical meta-analysis. Journal of Social Behavior and Personality.
 - Allison, J. (1970). Respiratory changes during transcendental meditation. The Lancet, 295(7651), 833-834.
